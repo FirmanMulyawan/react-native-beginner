@@ -1,0 +1,20 @@
+## https://docs.expo.dev/get-started/start-developing/
+npx create-expo-app@latest
+npx expo start
+
+## https://www.nativewind.dev/docs/getting-started/installation
+npm install nativewind react-native-reanimated@~3.17.4 react-native-safe-area-context@5.4.0
+npm install --dev tailwindcss@^3.4.17 prettier-plugin-tailwindcss@^0.5.11
+
+npx tailwindcss init
+
+npm install --save-dev babel-plugin-module-resolver
+
+## clean 
+rm -rf node_modules package-lock.json
+npm install
+
+npx expo prebuild --clean
+
+# vector icons
+https://icons.expo.fyi/Index
